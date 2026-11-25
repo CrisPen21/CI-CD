@@ -1,3 +1,4 @@
+const pruebaSinUsar = 42;
 const express = require('express');
 const { createService } = require('./taskService');
 function createApp(repository) {
