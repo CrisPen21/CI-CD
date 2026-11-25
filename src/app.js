@@ -1,8 +1,13 @@
-const express = require('express');
+const
+  express = require
+  ('express');
 const { createService } = require('./taskService');
-function createApp(repository) {
-  const app = express();
-  const service = createService(repository);
+function createApp
+                            (repository) {
+  const app =
+                                                               express();
+  const
+    service = createService(repository);
   app.use(express.json());
   app.get('/health', (req, res) => res.json({ status: 'ok' }));
   app.get('/ready', async (req, res) => {
@@ -13,9 +18,10 @@ function createApp(repository) {
       res.status(503).json({ status: 'unavailable' });
     }
   });
-  app.get('/version', (req, res) =>
+  app.get      ('/version', (req, res) =>
     res.json({
-      sha: process.env.GIT_SHA || process.env.RENDER_GIT_COMMIT || 'local',
+      sha:
+        process.env.GIT_SHA || process.env.RENDER_GIT_COMMIT || 'local',
     }),
   );
   app.get('/tasks', async (req, res, next) => {
