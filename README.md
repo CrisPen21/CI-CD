@@ -5,4 +5,5 @@ La aplicación ya está desarrollada. **Tu trabajo es construir los workflows en
 No subas `.env` ni tokens. El repositorio no contiene workflows resueltos.
 
 ## Flujo de trabajo
+
 Este repositorio utiliza integración continua (CI) para validar lint, formato y pruebas unitarias en cada Pull Request.
